@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="predxt web dashboard preview">
+  <rect width="1200" height="675" fill="#f4f6f8"/>
+  <rect x="64" y="64" width="1072" height="547" rx="8" fill="#ffffff" stroke="#dbe1e6"/>
+  <text x="96" y="124" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#18202a">predxt dashboard</text>
+  <text x="96" y="158" font-family="Arial, sans-serif" font-size="18" fill="#5b6570">Read-only prediction-market stream health and orderbook monitor</text>
+  <rect x="968" y="90" width="104" height="36" rx="8" fill="#eef8f2" stroke="#6fbf94"/>
+  <text x="986" y="114" font-family="Arial, sans-serif" font-size="15" fill="#14683f">connected</text>
+  <rect x="96" y="206" width="486" height="354" rx="8" fill="#ffffff" stroke="#dbe1e6"/>
+  <rect x="622" y="206" width="486" height="354" rx="8" fill="#101820"/>
+  <text x="124" y="250" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#18202a">Orderbook</text>
+  <text x="650" y="250" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Latest Event</text>
+  <rect x="124" y="282" width="205" height="72" rx="8" fill="#f7fafc" stroke="#e3e7eb"/>
+  <rect x="353" y="282" width="205" height="72" rx="8" fill="#f7fafc" stroke="#e3e7eb"/>
+  <text x="145" y="310" font-family="Arial, sans-serif" font-size="15" fill="#5b6570">Best bid</text>
+  <text x="145" y="338" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#18202a">0.48</text>
+  <text x="374" y="310" font-family="Arial, sans-serif" font-size="15" fill="#5b6570">Best ask</text>
+  <text x="374" y="338" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#18202a">0.51</text>
+  <g font-family="Arial, sans-serif" font-size="17">
+    <text x="128" y="402" fill="#9a3421">ask</text><text x="438" y="402" fill="#18202a">0.5100</text><text x="518" y="402" fill="#18202a">98.00</text>
+    <line x1="124" y1="419" x2="558" y2="419" stroke="#edf0f2"/>
+    <text x="128" y="452" fill="#9a3421">ask</text><text x="438" y="452" fill="#18202a">0.5200</text><text x="512" y="452" fill="#18202a">131.00</text>
+    <line x1="124" y1="469" x2="558" y2="469" stroke="#edf0f2"/>
+    <text x="128" y="502" fill="#12613b">bid</text><text x="438" y="502" fill="#18202a">0.4800</text><text x="504" y="502" fill="#18202a">120.50</text>
+    <line x1="124" y1="519" x2="558" y2="519" stroke="#edf0f2"/>
+  </g>
+  <text x="650" y="298" font-family="monospace" font-size="17" fill="#9ee6b6">{ "event_type": "price_change",</text>
+  <text x="650" y="330" font-family="monospace" font-size="17" fill="#dbeafe">  "venue": "polymarket",</text>
+  <text x="650" y="362" font-family="monospace" font-size="17" fill="#fde68a">  "asset_id": "demo-yes",</text>
+  <text x="650" y="394" font-family="monospace" font-size="17" fill="#f7fafc">  "price": 0.49</text>
+  <text x="650" y="426" font-family="monospace" font-size="17" fill="#9ee6b6">}</text>
+</svg>
